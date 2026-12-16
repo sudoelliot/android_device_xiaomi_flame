@@ -7,8 +7,8 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# TODO: Replace with PenguinOS / AOSPA common phone makefile if required by manifest
-# $(call inherit-product, vendor/penguin/config/common_full_phone.mk)
+# Inherit PenguinOS / AOSPA common phone config
+$(call inherit-product, vendor/aospa/config/common_full_phone.mk)
 
 # Inherit from flame device
 $(call inherit-product, device/xiaomi/flame/device.mk)
