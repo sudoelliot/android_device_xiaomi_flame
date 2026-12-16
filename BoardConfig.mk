@@ -109,8 +109,8 @@ BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(RAMDISK_MODULES_PATH)/mo
 BOARD_USES_METADATA_PARTITION := true
 
 # Partitions
-# TODO: Replace with PenguinOS / AOSPA reserved-size makefile if used
-# -include vendor/lineage/config/BoardConfigReservedSize.mk
+# If vendor/aospa/config/BoardConfigReservedSize.mk exists, uncomment below:
+# -include vendor/aospa/config/BoardConfigReservedSize.mk
 
 BOARD_FLASH_BLOCK_SIZE := 131072 # (BOARD_KERNEL_PAGESIZE * 64)
 
