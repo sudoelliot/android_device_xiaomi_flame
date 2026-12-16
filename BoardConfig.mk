@@ -67,9 +67,7 @@ BOARD_KERNEL_IMAGE_NAME := Image
 
 BOARD_KERNEL_CMDLINE := \
     log_buf_len=2M \
-    sysctl.kernel.firmware_config.force_sysfs_fallback=1 \
-    swinfo.fingerprint=$(LINEAGE_VERSION) \
-    mtdoops.fingerprint=$(LINEAGE_VERSION)
+    sysctl.kernel.firmware_config.force_sysfs_fallback=1
 
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
@@ -77,7 +75,7 @@ BOARD_BOOTCONFIG := \
     androidboot.serialconsole=0 \
     androidboot.usbcontroller=a600000.dwc3 \
     androidboot.load_modules_parallel=true \
-	androidboot.vendor.qspa=true
+    androidboot.vendor.qspa=true
 
 # Kernel (prebuilt)
 PREBUILT_PATH := device/xiaomi/flame-kernel
@@ -87,7 +85,7 @@ TARGET_KERNEL_VERSION := 6.6
 BOARD_PREBUILT_DTBIMAGE_DIR := $(PREBUILT_PATH)/images/dtbs/
 BOARD_PREBUILT_DTBOIMAGE := $(PREBUILT_PATH)/images/dtbo.img
 PRODUCT_COPY_FILES += \
-	$(PREBUILT_PATH)/images/kernel:kernel
+    $(PREBUILT_PATH)/images/kernel:kernel
 
 # Kernel modules
 GKI_VERSION := 6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k
@@ -111,7 +109,8 @@ BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(RAMDISK_MODULES_PATH)/mo
 BOARD_USES_METADATA_PARTITION := true
 
 # Partitions
--include vendor/lineage/config/BoardConfigReservedSize.mk
+# TODO: Replace with PenguinOS / AOSPA reserved-size makefile if used
+# -include vendor/lineage/config/BoardConfigReservedSize.mk
 
 BOARD_FLASH_BLOCK_SIZE := 131072 # (BOARD_KERNEL_PAGESIZE * 64)
 
