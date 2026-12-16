@@ -8,10 +8,10 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit from PenguinOS common configuration.
-$(call inherit-product, vendor/aospa/config/common_full_phone.mk)
+# Inherit from the AOSPA configuration.
+$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
-# Inherit from flame device.
+# Inherit from flame device
 $(call inherit-product, device/xiaomi/flame/device.mk)
 
 # Device identifiers
