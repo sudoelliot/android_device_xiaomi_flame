@@ -1,4 +1,3 @@
-
 #
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
@@ -8,15 +7,15 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit from the AOSPA configuration.
-$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
+# TODO: Replace with PenguinOS / AOSPA common phone makefile if required by manifest
+# $(call inherit-product, vendor/penguin/config/common_full_phone.mk)
 
 # Inherit from flame device
 $(call inherit-product, device/xiaomi/flame/device.mk)
 
 # Device identifiers
 PRODUCT_DEVICE := flame
-PRODUCT_NAME := lineage_flame
+PRODUCT_NAME := penguin_flame
 PRODUCT_BRAND := Redmi
 PRODUCT_MODEL := 2411DRN47I
 PRODUCT_MANUFACTURER := Xiaomi
